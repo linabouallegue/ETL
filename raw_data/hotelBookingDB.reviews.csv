@@ -1,0 +1,21 @@
+_id,user,hotel,rating,comment,createdAt,__v
+694b6a2a045a8213dec385c2,694b4c60115d2f57990461f2,694b68a1b22fc6851c105182,4,i like it !,2025-12-24T04:20:58.638Z,0
+694b73eb835a7b8f3b3bb560,694b4c60115d2f57990461f2,694b70ad608ffb0921417882,5,wow,2025-12-24T05:02:35.390Z,0
+694b7611835a7b8f3b3bb58f,694b75ac835a7b8f3b3bb582,694b70ad608ffb092141788a,3,Hôtel correct mais les chambres mériteraient un petit rafraîchissement.,2025-12-24T05:11:45.465Z,0
+694b7812835a7b8f3b3bb5bb,694b77dd835a7b8f3b3bb5ae,694b70ad608ffb0921417892,1,"Très mauvaise expérience, chambre sale et service inexistant.",2025-12-24T05:20:18.511Z,0
+694b784b835a7b8f3b3bb5c9,694b77dd835a7b8f3b3bb5ae,694b70ad608ffb092141788f,4,"Séjour agréable, hôtel bien entretenu et proche de la plage.",2025-12-24T05:21:15.205Z,0
+694b78e6835a7b8f3b3bb5db,694b7874835a7b8f3b3bb5d0,694b70ad608ffb0921417894,5,Très calme et bien situé. Idéal pour se détendre en famille ou en couple.,2025-12-24T05:23:50.232Z,0
+694b7913835a7b8f3b3bb5eb,694b7874835a7b8f3b3bb5d0,694b70ad608ffb0921417894,5,Très calme et bien situé. Idéal pour se détendre en famille ou en couple.,2025-12-24T05:24:35.822Z,0
+694b7ab2835a7b8f3b3bb602,694b4c60115d2f57990461f2,694b70ad608ffb0921417882,5,wow,2025-12-24T05:31:30.883Z,0
+694c226aa7b06e28a050c550,694c21f0a7b06e28a050c545,694b70ad608ffb092141788c,2,Personnel peu réactif et équipements vieillissants.,2025-12-24T17:27:06.436Z,0
+694c54eedbdd6d63c3767fdb,694c54a1dbdd6d63c3767fce,694b70ad608ffb0921417886,3,"Séjour moyen, rien d’exceptionnel mais correct pour le prix.",2025-12-24T21:02:38.916Z,0
+694c555bdbdd6d63c3767fe9,694c54a1dbdd6d63c3767fce,694b70ad608ffb0921417887,4,"Hôtel magnifique, vue incroyable et service irréprochable. Rapport qualité/prix parfait.",2025-12-24T21:04:27.431Z,0
+694dab27c2128dec76e6facb,694c21f0a7b06e28a050c545,694b70ad608ffb0921417883,3,Hôtel convenable pour un court séjour. Service rapide et environnement calme. Les équipements pourraient être modernisés.,2025-12-25T21:22:47.898Z,0
+694dbe5542cc5ab94a4df6d6,694dbdc842cc5ab94a4df6c3,694b70ad608ffb0921417883,3,Hôtel confortable et bien situé. Les chambres sont bien équipées et le service est professionnel. Petit-déjeuner correct et ambiance agréable.,2025-12-25T22:44:37.505Z,0
+6955825f89ca736976ac41c0,69556ffe89ca736976ac41ab,694b70ad608ffb0921417886,3,Hôtel agréable avec un bon niveau de confort. Les chambres sont bien équipées et propres. Le service est professionnel et le petit-déjeuner varié. Très bon choix pour un séjour touristique ou professionnel.,2025-12-31T20:06:55.039Z,0
+69558afe2e4f515ab902da37,69556ffe89ca736976ac41ab,694b70ad608ffb0921417882,4,"Hôtel de standing offrant un excellent confort. Les chambres sont spacieuses, modernes et bien décorées. Les services proposés (restaurant, spa, piscine) sont de haute qualité. Le personnel est attentif et professionnel.",2025-12-31T20:43:42.802Z,0
+695592402e4f515ab902da52,6955909f2e4f515ab902da43,69558e1b678c5a12d6d754dd,3,Hôtel agréable avec un bon niveau de confort,2025-12-31T21:14:40.575Z,0
+695599742e4f515ab902da6f,695599302e4f515ab902da56,69558e1b678c5a12d6d754e2,5,Hôtel de luxe offrant une expérience exceptionnelle.,2025-12-31T21:45:24.243Z,0
+695599f82e4f515ab902dabb,695599b02e4f515ab902da9a,69558e1b678c5a12d6d754eb,3,Les chambres sont bien équipées et propres.,2025-12-31T21:47:36.556Z,0
+69559a8a2e4f515ab902dacd,695599b02e4f515ab902da9a,69558e1b678c5a12d6d754f4,2,Hôtel correct offrant les services essentiels.,2025-12-31T21:50:02.229Z,0
+69559f882e4f515ab902daf3,69559f3e2e4f515ab902dada,69558e1b678c5a12d6d75503,4,"Les services proposés (restaurant, spa, piscine) sont de haute qualité.",2025-12-31T22:11:20.838Z,0

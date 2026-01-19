@@ -1,0 +1,361 @@
+_id,name,description,price,hotel,createdAt,__v
+695597edbd5363ffcee9d5a7,Visite de la Medina - 1.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754d8,2025-12-31T21:38:53.199Z,0
+695597edbd5363ffcee9d5a8,Sortie bateau - 1.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754d8,2025-12-31T21:38:53.199Z,0
+695597edbd5363ffcee9d5a9,Cours de cuisine locale - 1.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754d8,2025-12-31T21:38:53.199Z,0
+695597edbd5363ffcee9d5aa,Visite de la Medina - 2.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754d9,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5ab,Sortie bateau - 2.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754d9,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5ac,Cours de cuisine locale - 2.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754d9,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5ad,Visite de la Medina - 3.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754da,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5ae,Sortie bateau - 3.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754da,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5af,Cours de cuisine locale - 3.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754da,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b0,Visite de la Medina - 4.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754db,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b1,Sortie bateau - 4.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754db,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b2,Cours de cuisine locale - 4.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754db,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b3,Visite de la Medina - 5.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754dc,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b4,Sortie bateau - 5.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754dc,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b5,Cours de cuisine locale - 5.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754dc,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b6,Visite de la Medina - 6.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754dd,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b7,Sortie bateau - 6.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754dd,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b8,Cours de cuisine locale - 6.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754dd,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5b9,Visite de la Medina - 7.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754de,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5ba,Sortie bateau - 7.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754de,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5bb,Cours de cuisine locale - 7.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754de,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5bc,Visite de la Medina - 8.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754df,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5bd,Sortie bateau - 8.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754df,2025-12-31T21:38:53.200Z,0
+695597edbd5363ffcee9d5be,Cours de cuisine locale - 8.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754df,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5bf,Visite de la Medina - 9.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754e0,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c0,Sortie bateau - 9.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754e0,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c1,Cours de cuisine locale - 9.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754e0,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c2,Visite de la Medina - 10.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754e1,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c3,Sortie bateau - 10.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754e1,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c4,Cours de cuisine locale - 10.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754e1,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c5,Visite de la Medina - 11.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754e2,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c6,Sortie bateau - 11.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754e2,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c7,Cours de cuisine locale - 11.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754e2,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c8,Visite de la Medina - 12.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754e3,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5c9,Sortie bateau - 12.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754e3,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5ca,Cours de cuisine locale - 12.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754e3,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5cb,Visite de la Medina - 13.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754e4,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5cc,Sortie bateau - 13.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754e4,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5cd,Cours de cuisine locale - 13.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754e4,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5ce,Visite de la Medina - 14.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754e5,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5cf,Sortie bateau - 14.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754e5,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d0,Cours de cuisine locale - 14.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754e5,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d1,Visite de la Medina - 15.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754e6,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d2,Sortie bateau - 15.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754e6,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d3,Cours de cuisine locale - 15.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754e6,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d4,Visite de la Medina - 16.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754e7,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d5,Sortie bateau - 16.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754e7,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d6,Cours de cuisine locale - 16.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754e7,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d7,Visite de la Medina - 17.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754e8,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d8,Sortie bateau - 17.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754e8,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5d9,Cours de cuisine locale - 17.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754e8,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5da,Visite de la Medina - 18.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754e9,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5db,Sortie bateau - 18.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754e9,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5dc,Cours de cuisine locale - 18.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754e9,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5dd,Visite de la Medina - 19.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754ea,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5de,Sortie bateau - 19.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754ea,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5df,Cours de cuisine locale - 19.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754ea,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5e0,Visite de la Medina - 20.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754eb,2025-12-31T21:38:53.201Z,0
+695597edbd5363ffcee9d5e1,Sortie bateau - 20.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754eb,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e2,Cours de cuisine locale - 20.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754eb,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e3,Visite de la Medina - 21.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754ec,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e4,Sortie bateau - 21.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754ec,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e5,Cours de cuisine locale - 21.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754ec,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e6,Visite de la Medina - 22.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754ed,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e7,Sortie bateau - 22.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754ed,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e8,Cours de cuisine locale - 22.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754ed,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5e9,Visite de la Medina - 23.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754ee,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5ea,Sortie bateau - 23.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754ee,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5eb,Cours de cuisine locale - 23.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754ee,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5ec,Visite de la Medina - 24.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754ef,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5ed,Sortie bateau - 24.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754ef,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5ee,Cours de cuisine locale - 24.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754ef,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5ef,Visite de la Medina - 25.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754f0,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f0,Sortie bateau - 25.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754f0,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f1,Cours de cuisine locale - 25.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754f0,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f2,Visite de la Medina - 26.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754f1,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f3,Sortie bateau - 26.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754f1,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f4,Cours de cuisine locale - 26.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754f1,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f5,Visite de la Medina - 27.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754f2,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f6,Sortie bateau - 27.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754f2,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f7,Cours de cuisine locale - 27.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754f2,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f8,Visite de la Medina - 28.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754f3,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5f9,Sortie bateau - 28.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754f3,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5fa,Cours de cuisine locale - 28.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754f3,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5fb,Visite de la Medina - 29.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754f4,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5fc,Sortie bateau - 29.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754f4,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5fd,Cours de cuisine locale - 29.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754f4,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5fe,Visite de la Medina - 30.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754f5,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d5ff,Sortie bateau - 30.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754f5,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d600,Cours de cuisine locale - 30.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754f5,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d601,Visite de la Medina - 31.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754f6,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d602,Sortie bateau - 31.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754f6,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d603,Cours de cuisine locale - 31.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754f6,2025-12-31T21:38:53.202Z,0
+695597edbd5363ffcee9d604,Visite de la Medina - 32.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754f7,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d605,Sortie bateau - 32.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754f7,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d606,Cours de cuisine locale - 32.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754f7,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d607,Visite de la Medina - 33.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754f8,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d608,Sortie bateau - 33.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754f8,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d609,Cours de cuisine locale - 33.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754f8,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d60a,Visite de la Medina - 34.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754f9,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d60b,Sortie bateau - 34.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754f9,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d60c,Cours de cuisine locale - 34.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754f9,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d60d,Visite de la Medina - 35.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754fa,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d60e,Sortie bateau - 35.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754fa,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d60f,Cours de cuisine locale - 35.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754fa,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d610,Visite de la Medina - 36.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754fb,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d611,Sortie bateau - 36.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754fb,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d612,Cours de cuisine locale - 36.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754fb,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d613,Visite de la Medina - 37.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754fc,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d614,Sortie bateau - 37.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754fc,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d615,Cours de cuisine locale - 37.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754fc,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d616,Visite de la Medina - 38.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d754fd,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d617,Sortie bateau - 38.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d754fd,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d618,Cours de cuisine locale - 38.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d754fd,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d619,Visite de la Medina - 39.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d754fe,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d61a,Sortie bateau - 39.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d754fe,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d61b,Cours de cuisine locale - 39.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d754fe,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d61c,Visite de la Medina - 40.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d754ff,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d61d,Sortie bateau - 40.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d754ff,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d61e,Cours de cuisine locale - 40.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d754ff,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d61f,Visite de la Medina - 41.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75500,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d620,Sortie bateau - 41.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75500,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d621,Cours de cuisine locale - 41.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75500,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d622,Visite de la Medina - 42.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75501,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d623,Sortie bateau - 42.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75501,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d624,Cours de cuisine locale - 42.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75501,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d625,Visite de la Medina - 43.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75502,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d626,Sortie bateau - 43.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75502,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d627,Cours de cuisine locale - 43.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75502,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d628,Visite de la Medina - 44.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75503,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d629,Sortie bateau - 44.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75503,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d62a,Cours de cuisine locale - 44.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75503,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d62b,Visite de la Medina - 45.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75504,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d62c,Sortie bateau - 45.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75504,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d62d,Cours de cuisine locale - 45.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75504,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d62e,Visite de la Medina - 46.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75505,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d62f,Sortie bateau - 46.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75505,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d630,Cours de cuisine locale - 46.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75505,2025-12-31T21:38:53.203Z,0
+695597edbd5363ffcee9d631,Visite de la Medina - 47.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75506,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d632,Sortie bateau - 47.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75506,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d633,Cours de cuisine locale - 47.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75506,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d634,Visite de la Medina - 48.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75507,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d635,Sortie bateau - 48.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75507,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d636,Cours de cuisine locale - 48.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75507,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d637,Visite de la Medina - 49.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75508,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d638,Sortie bateau - 49.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75508,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d639,Cours de cuisine locale - 49.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75508,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d63a,Visite de la Medina - 50.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75509,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d63b,Sortie bateau - 50.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75509,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d63c,Cours de cuisine locale - 50.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75509,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d63d,Visite de la Medina - 51.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7550a,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d63e,Sortie bateau - 51.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7550a,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d63f,Cours de cuisine locale - 51.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7550a,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d640,Visite de la Medina - 52.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7550b,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d641,Sortie bateau - 52.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7550b,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d642,Cours de cuisine locale - 52.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7550b,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d643,Visite de la Medina - 53.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7550c,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d644,Sortie bateau - 53.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7550c,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d645,Cours de cuisine locale - 53.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7550c,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d646,Visite de la Medina - 54.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7550d,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d647,Sortie bateau - 54.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7550d,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d648,Cours de cuisine locale - 54.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7550d,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d649,Visite de la Medina - 55.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7550e,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d64a,Sortie bateau - 55.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7550e,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d64b,Cours de cuisine locale - 55.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7550e,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d64c,Visite de la Medina - 56.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7550f,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d64d,Sortie bateau - 56.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7550f,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d64e,Cours de cuisine locale - 56.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7550f,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d64f,Visite de la Medina - 57.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75510,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d650,Sortie bateau - 57.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75510,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d651,Cours de cuisine locale - 57.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75510,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d652,Visite de la Medina - 58.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75511,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d653,Sortie bateau - 58.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75511,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d654,Cours de cuisine locale - 58.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75511,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d655,Visite de la Medina - 59.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75512,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d656,Sortie bateau - 59.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75512,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d657,Cours de cuisine locale - 59.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75512,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d658,Visite de la Medina - 60.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75513,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d659,Sortie bateau - 60.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75513,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d65a,Cours de cuisine locale - 60.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75513,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d65b,Visite de la Medina - 61.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75514,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d65c,Sortie bateau - 61.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75514,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d65d,Cours de cuisine locale - 61.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75514,2025-12-31T21:38:53.204Z,0
+695597edbd5363ffcee9d65e,Visite de la Medina - 62.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75515,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d65f,Sortie bateau - 62.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75515,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d660,Cours de cuisine locale - 62.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75515,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d661,Visite de la Medina - 63.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75516,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d662,Sortie bateau - 63.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75516,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d663,Cours de cuisine locale - 63.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75516,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d664,Visite de la Medina - 64.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75517,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d665,Sortie bateau - 64.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75517,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d666,Cours de cuisine locale - 64.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75517,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d667,Visite de la Medina - 65.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75518,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d668,Sortie bateau - 65.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75518,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d669,Cours de cuisine locale - 65.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75518,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d66a,Visite de la Medina - 66.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75519,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d66b,Sortie bateau - 66.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75519,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d66c,Cours de cuisine locale - 66.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75519,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d66d,Visite de la Medina - 67.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7551a,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d66e,Sortie bateau - 67.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7551a,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d66f,Cours de cuisine locale - 67.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7551a,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d670,Visite de la Medina - 68.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7551b,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d671,Sortie bateau - 68.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7551b,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d672,Cours de cuisine locale - 68.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7551b,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d673,Visite de la Medina - 69.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7551c,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d674,Sortie bateau - 69.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7551c,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d675,Cours de cuisine locale - 69.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7551c,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d676,Visite de la Medina - 70.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7551d,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d677,Sortie bateau - 70.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7551d,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d678,Cours de cuisine locale - 70.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7551d,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d679,Visite de la Medina - 71.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7551e,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d67a,Sortie bateau - 71.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7551e,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d67b,Cours de cuisine locale - 71.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7551e,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d67c,Visite de la Medina - 72.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7551f,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d67d,Sortie bateau - 72.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7551f,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d67e,Cours de cuisine locale - 72.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7551f,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d67f,Visite de la Medina - 73.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75520,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d680,Sortie bateau - 73.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75520,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d681,Cours de cuisine locale - 73.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75520,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d682,Visite de la Medina - 74.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75521,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d683,Sortie bateau - 74.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75521,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d684,Cours de cuisine locale - 74.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75521,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d685,Visite de la Medina - 75.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75522,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d686,Sortie bateau - 75.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75522,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d687,Cours de cuisine locale - 75.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75522,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d688,Visite de la Medina - 76.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75523,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d689,Sortie bateau - 76.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75523,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d68a,Cours de cuisine locale - 76.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75523,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d68b,Visite de la Medina - 77.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75524,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d68c,Sortie bateau - 77.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75524,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d68d,Cours de cuisine locale - 77.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75524,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d68e,Visite de la Medina - 78.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75525,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d68f,Sortie bateau - 78.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75525,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d690,Cours de cuisine locale - 78.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75525,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d691,Visite de la Medina - 79.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75526,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d692,Sortie bateau - 79.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75526,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d693,Cours de cuisine locale - 79.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75526,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d694,Visite de la Medina - 80.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75527,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d695,Sortie bateau - 80.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75527,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d696,Cours de cuisine locale - 80.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75527,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d697,Visite de la Medina - 81.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75528,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d698,Sortie bateau - 81.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75528,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d699,Cours de cuisine locale - 81.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75528,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d69a,Visite de la Medina - 82.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75529,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d69b,Sortie bateau - 82.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75529,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d69c,Cours de cuisine locale - 82.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75529,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d69d,Visite de la Medina - 83.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7552a,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d69e,Sortie bateau - 83.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7552a,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d69f,Cours de cuisine locale - 83.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7552a,2025-12-31T21:38:53.205Z,0
+695597edbd5363ffcee9d6a0,Visite de la Medina - 84.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7552b,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a1,Sortie bateau - 84.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7552b,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a2,Cours de cuisine locale - 84.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7552b,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a3,Visite de la Medina - 85.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7552c,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a4,Sortie bateau - 85.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7552c,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a5,Cours de cuisine locale - 85.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7552c,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a6,Visite de la Medina - 86.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7552d,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a7,Sortie bateau - 86.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7552d,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a8,Cours de cuisine locale - 86.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7552d,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6a9,Visite de la Medina - 87.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7552e,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6aa,Sortie bateau - 87.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7552e,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ab,Cours de cuisine locale - 87.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7552e,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ac,Visite de la Medina - 88.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7552f,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ad,Sortie bateau - 88.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7552f,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ae,Cours de cuisine locale - 88.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7552f,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6af,Visite de la Medina - 89.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75530,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b0,Sortie bateau - 89.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75530,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b1,Cours de cuisine locale - 89.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75530,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b2,Visite de la Medina - 90.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75531,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b3,Sortie bateau - 90.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75531,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b4,Cours de cuisine locale - 90.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75531,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b5,Visite de la Medina - 91.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75532,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b6,Sortie bateau - 91.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75532,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b7,Cours de cuisine locale - 91.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75532,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b8,Visite de la Medina - 92.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75533,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6b9,Sortie bateau - 92.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75533,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ba,Cours de cuisine locale - 92.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75533,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6bb,Visite de la Medina - 93.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75534,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6bc,Sortie bateau - 93.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75534,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6bd,Cours de cuisine locale - 93.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75534,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6be,Visite de la Medina - 94.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75535,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6bf,Sortie bateau - 94.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75535,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c0,Cours de cuisine locale - 94.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75535,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c1,Visite de la Medina - 95.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75536,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c2,Sortie bateau - 95.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75536,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c3,Cours de cuisine locale - 95.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75536,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c4,Visite de la Medina - 96.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75537,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c5,Sortie bateau - 96.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75537,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c6,Cours de cuisine locale - 96.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75537,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c7,Visite de la Medina - 97.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75538,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c8,Sortie bateau - 97.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75538,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6c9,Cours de cuisine locale - 97.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75538,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ca,Visite de la Medina - 98.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75539,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6cb,Sortie bateau - 98.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75539,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6cc,Cours de cuisine locale - 98.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75539,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6cd,Visite de la Medina - 99.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7553a,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6ce,Sortie bateau - 99.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7553a,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6cf,Cours de cuisine locale - 99.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7553a,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d0,Visite de la Medina - 100.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7553b,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d1,Sortie bateau - 100.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7553b,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d2,Cours de cuisine locale - 100.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7553b,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d3,Visite de la Medina - 101.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7553c,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d4,Sortie bateau - 101.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7553c,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d5,Cours de cuisine locale - 101.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7553c,2025-12-31T21:38:53.206Z,0
+695597edbd5363ffcee9d6d6,Visite de la Medina - 102.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7553d,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6d7,Sortie bateau - 102.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7553d,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6d8,Cours de cuisine locale - 102.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7553d,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6d9,Visite de la Medina - 103.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7553e,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6da,Sortie bateau - 103.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7553e,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6db,Cours de cuisine locale - 103.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7553e,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6dc,Visite de la Medina - 104.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7553f,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6dd,Sortie bateau - 104.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7553f,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6de,Cours de cuisine locale - 104.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7553f,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6df,Visite de la Medina - 105.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75540,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e0,Sortie bateau - 105.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75540,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e1,Cours de cuisine locale - 105.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75540,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e2,Visite de la Medina - 106.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75541,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e3,Sortie bateau - 106.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75541,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e4,Cours de cuisine locale - 106.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75541,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e5,Visite de la Medina - 107.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75542,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e6,Sortie bateau - 107.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75542,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e7,Cours de cuisine locale - 107.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75542,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e8,Visite de la Medina - 108.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75543,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6e9,Sortie bateau - 108.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75543,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6ea,Cours de cuisine locale - 108.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75543,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6eb,Visite de la Medina - 109.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75544,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6ec,Sortie bateau - 109.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75544,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6ed,Cours de cuisine locale - 109.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75544,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6ee,Visite de la Medina - 110.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75545,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6ef,Sortie bateau - 110.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75545,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f0,Cours de cuisine locale - 110.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75545,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f1,Visite de la Medina - 111.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75546,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f2,Sortie bateau - 111.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75546,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f3,Cours de cuisine locale - 111.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75546,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f4,Visite de la Medina - 112.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d75547,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f5,Sortie bateau - 112.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d75547,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f6,Cours de cuisine locale - 112.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d75547,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f7,Visite de la Medina - 113.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d75548,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f8,Sortie bateau - 113.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d75548,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6f9,Cours de cuisine locale - 113.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d75548,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6fa,Visite de la Medina - 114.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d75549,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6fb,Sortie bateau - 114.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d75549,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6fc,Cours de cuisine locale - 114.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d75549,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6fd,Visite de la Medina - 115.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7554a,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6fe,Sortie bateau - 115.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7554a,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d6ff,Cours de cuisine locale - 115.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7554a,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d700,Visite de la Medina - 116.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7554b,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d701,Sortie bateau - 116.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7554b,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d702,Cours de cuisine locale - 116.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7554b,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d703,Visite de la Medina - 117.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7554c,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d704,Sortie bateau - 117.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7554c,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d705,Cours de cuisine locale - 117.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7554c,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d706,Visite de la Medina - 118.1,Tour guide de 2h dans la vieille ville.,45,69558e1b678c5a12d6d7554d,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d707,Sortie bateau - 118.2,Croisiere detente avec baignade.,80,69558e1b678c5a12d6d7554d,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d708,Cours de cuisine locale - 118.3,Atelier culinaire avec degustation.,55,69558e1b678c5a12d6d7554d,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d709,Visite de la Medina - 119.1,Tour guide de 2h dans la vieille ville.,50,69558e1b678c5a12d6d7554e,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d70a,Sortie bateau - 119.2,Croisiere detente avec baignade.,85,69558e1b678c5a12d6d7554e,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d70b,Cours de cuisine locale - 119.3,Atelier culinaire avec degustation.,60,69558e1b678c5a12d6d7554e,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d70c,Visite de la Medina - 120.1,Tour guide de 2h dans la vieille ville.,55,69558e1b678c5a12d6d7554f,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d70d,Sortie bateau - 120.2,Croisiere detente avec baignade.,90,69558e1b678c5a12d6d7554f,2025-12-31T21:38:53.207Z,0
+695597edbd5363ffcee9d70e,Cours de cuisine locale - 120.3,Atelier culinaire avec degustation.,65,69558e1b678c5a12d6d7554f,2025-12-31T21:38:53.207Z,0

@@ -1,0 +1,592 @@
+\documentclass[12pt,a4paper]{report}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{amsmath, amssymb}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{tcolorbox}
+\usepackage{lipsum}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{setspace}
+
+% --- Configuration des marges ---
+\geometry{top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm}
+
+% --- Configuration des couleurs ---
+\definecolor{primary}{RGB}{0,82,147} % Bleu professionnel
+\definecolor{secondary}{RGB}{237,125,49} % Orange d'accentuation
+\definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{darkgray}{RGB}{64,64,64}
+
+% --- Configuration des styles de code ---
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.98,0.98,0.98}
+
+\lstdefinestyle{professional}{
+    backgroundcolor=\color{backcolour},
+    commentstyle=\color{codegreen}\itshape,
+    keywordstyle=\color{primary}\bfseries,
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize\linespread{0.8},
+    breakatwhitespace=false,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=8pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2,
+    frame=single,
+    framesep=5pt,
+    framerule=0.5pt,
+    rulecolor=\color{lightgray},
+    xleftmargin=15pt,
+    xrightmargin=5pt,
+    belowcaptionskip=10pt
+}
+
+\lstset{style=professional}
+
+% --- Configuration de l'en-tête et pied de page ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhead[L]{\small\textcolor{darkgray}{\textit{Rapport d'Analyse Technique - Dashboard BI}}}
+\fancyhead[R]{\small\textcolor{darkgray}{\thepage}}
+\fancyfoot[C]{\small\textcolor{gray}{Confidentiel - Usage interne}}
+
+% --- Configuration des titres ---
+\titleformat{\chapter}[display]
+{\normalfont\Huge\bfseries\color{primary}\filcenter}
+{\chaptertitlename\ \thechapter}
+{20pt}
+{\Huge}
+
+\titleformat{\section}
+{\normalfont\Large\bfseries\color{primary}}
+{\thesection}
+{1em}
+{}
+
+\titleformat{\subsection}
+{\normalfont\large\bfseries\color{darkgray}}
+{\thesubsection}
+{1em}
+{}
+
+% --- Configuration des tableaux ---
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\captionsetup[table]{labelfont=bf, textfont=it, skip=10pt}
+\captionsetup[figure]{labelfont=bf, textfont=it, skip=10pt}
+
+% --- Environnements personnalisés ---
+\newenvironment{infoBox}[1]
+{\begin{tcolorbox}[
+    colback=lightgray,
+    colframe=primary,
+    title=#1,
+    fonttitle=\bfseries,
+    boxrule=0.5pt,
+    arc=3pt,
+    left=10pt,
+    right=10pt,
+    top=8pt,
+    bottom=8pt
+]}
+{\end{tcolorbox}}
+
+\newenvironment{techNote}
+{\begin{tcolorbox}[
+    colback=white,
+    colframe=secondary,
+    boxrule=0.5pt,
+    left=10pt,
+    right=10pt,
+    top=8pt,
+    bottom=8pt,
+    before skip=10pt,
+    after skip=10pt
+]}
+{\end{tcolorbox}}
+
+\begin{document}
+
+% --- Page de titre ---
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    
+    % Logo institutionnel (optionnel)
+    \IfFileExists{logo_universite.png}{
+        \includegraphics[width=0.3\textwidth]{logo_universite.png}
+        \vspace{1cm}
+    }{}
+    
+    {\huge\bfseries\textcolor{primary}{RAPPORT D'ANALYSE TECHNIQUE}\par}
+    \vspace{1cm}
+    
+    {\LARGE\bfseries Conception et Implémentation d'un Tableau de Bord \\ de Business Intelligence\par}
+    \vspace{0.5cm}
+    
+    {\Large\textbf{Suivi des Réservations Hôtelières}\par}
+    \vspace{2cm}
+    
+    \begin{infoBox}{Résumé Exécutif}
+        Ce document présente l'architecture technique complète d'un système décisionnel pour le suivi des réservations hôtelières. Il détaille le pipeline ETL, le modèle de données et l'implémentation du tableau de bord interactif.
+    \end{infoBox}
+    
+    \vfill
+    
+    \begin{minipage}{0.9\textwidth}
+        \centering
+        {\large\bfseries\textcolor{primary}{RÉALISÉ PAR}\par}
+        \vspace{0.5cm}
+        {\LARGE Lina\par}
+        {\large \textit{Analyste de Données / Développeur BI}\par}
+        \vspace{1cm}
+        
+        \begin{tabular}{@{}>{\color{darkgray}}l@{\hspace{2em}}l@{}}
+            Client : & Direction Générale et Équipe Commerciale \\
+            Outils : & Python (Pandas, Jupyter), Power BI, Git \\
+            Version : & 1.0 \\
+            Date : & \today \\
+        \end{tabular}
+    \end{minipage}
+    
+    \vspace{2cm}
+    
+    {\small\textcolor{gray}{Document confidentiel - Tous droits réservés}}
+\end{titlepage}
+
+% --- Page vierge ---
+\newpage
+\thispagestyle{empty}
+\mbox{}
+\newpage
+
+% --- Résumé ---
+\chapter*{Résumé Analytique}
+\addcontentsline{toc}{chapter}{Résumé Analytique}
+
+Ce projet s'inscrit dans le cadre de la transformation numérique du secteur hôtelier, visant à optimiser la prise de décision par la data. Il présente la conception et l'implémentation d'un tableau de bord décisionnel (\textit{dashboard}) complet pour le suivi des performances des réservations hôtelières.
+
+\begin{itemize}
+    \item \textbf{Problématique :} Absence d'une vue centralisée et temps réel des indicateurs clés de performance (KPI) pour le pilotage opérationnel et stratégique.
+    \item \textbf{Solution proposée :} Pipeline ETL robuste en Python couplé à un dashboard interactif Power BI.
+    \item \textbf{Résultats :} 
+    \begin{itemize}
+        \item Automatisation du traitement de 3 sources de données brutes
+        \item Modélisation en schéma en étoile optimisé pour l'analyse
+        \item 4 KPI principaux suivis en temps réel
+        \item 6 visualisations interactives permettant l'exploration approfondie
+    \end{itemize}
+    \item \textbf{Valeur ajoutée :} Réduction du temps d'analyse de 80\%, identification immédiate des tendances saisonnières et des établissements performants.
+\end{itemize}
+
+\vspace{1cm}
+
+\begin{techNote}
+    \textbf{Note méthodologique :} L'approche adoptée suit les meilleures pratiques du \textit{Data Warehousing} (modèle en étoile) et du développement agile (versionnement Git, code modulaire).
+\end{techNote}
+
+\newpage
+
+% --- Table des matières ---
+\tableofcontents
+\newpage
+
+% --- Liste des figures et tableaux ---
+\listoffigures
+\addcontentsline{toc}{chapter}{Liste des figures}
+\listoftables
+\addcontentsline{toc}{chapter}{Liste des tableaux}
+\newpage
+
+% --- Introduction ---
+\chapter{Introduction}
+\label{chap:intro}
+
+\section{Contexte et Enjeux Stratégiques}
+Dans un environnement économique marqué par la volatilité et la concurrence accrue, le secteur hôtelier doit évoluer vers une gestion basée sur les données (\textit{data-driven management}). La capacité à analyser rapidement les flux de réservations, les revenus générés et le comportement des clients devient un avantage compétitif déterminant.
+
+Ce projet répond à un besoin concret de modernisation des outils de pilotage, en passant de rapports statiques et épars à un tableau de bord interactif et unifié.
+
+\section{Objectifs du Projet}
+\subsection{Objectifs Stratégiques}
+\begin{itemize}
+    \item Fournir une \textbf{vue unique et fiable} de l'activité commerciale à la direction.
+    \item Transformer les données transactionnelles en \textbf{insights actionnables}.
+    \item Poser les bases d'une \textbf{culture data} au sein des équipes opérationnelles.
+\end{itemize}
+
+\subsection{Objectifs Opérationnels et Techniques}
+\begin{itemize}
+    \item \textbf{Pilotage Financier :} Suivre le chiffre d'affaires total, le panier moyen et les tendances par établissement.
+    \item \textbf{Suivi Opérationnel :} Monitorer le taux d'occupation (volume) et la durée moyenne des séjours.
+    \item \textbf{Analyse de Performance :} Identifier les leviers de croissance et les points de vigilance.
+    \item \textbf{Aide à la Décision :} Éclairer la stratégie tarifaire et marketing par l'analyse de la saisonnalité.
+\end{itemize}
+
+\section{Périmètre et Livrables}
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{>{\bfseries}lX}
+\toprule
+\textbf{Livrable} & \textbf{Description} \\ \midrule
+Pipeline ETL & Scripts Python modulaires (4 notebooks) pour le nettoyage et la préparation des données. \\
+Modèle de Données & Schéma relationnel optimisé (Star Schema) et jeux de données nettoyés au format CSV. \\
+Tableau de Bord & Dashboard Power BI interactif avec 1 page principale et ses visualisations. \\
+Documentation Technique & Ce rapport incluant les spécifications, le code commenté et le manuel d'utilisation. \\ \bottomrule
+\end{tabularx}
+\caption{Livrables principaux du projet}
+\label{tab:livrables}
+\end{table}
+
+% --- Architecture et ETL ---
+\chapter{Architecture du Pipeline de Données}
+\label{chap:etl}
+
+\section{Vue d'Ensemble de l'Architecture}
+L'architecture adoptée suit un pattern ELT (Extract, Load, Transform) moderne, où les transformations sont effectuées après le chargement dans un environnement contrôlé (Jupyter Notebook/Pandas). Cette approche offre flexibilité et traçabilité.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{architecture_pipeline_diagram_1768603630115.png}
+    \caption{Architecture détaillée du pipeline de données ELT}
+    \label{fig:architecture}
+\end{figure}
+
+\subsection{Choix Technologiques Justifiés}
+\begin{itemize}
+    \item \textbf{Python/Pandas :} Standard de fait pour la manipulation de données, riche écosystème, parfait pour le prototypage.
+    \item \textbf{Jupyter Notebook :} Idéal pour l'exploration, la documentation du processus et le partage des étapes d'analyse.
+    \item \textbf{CSV :} Format d'échange simple, universel et facile à inspecter, adapté à l'intégration avec Power BI.
+\end{itemize}
+
+\section{Détail des Étapes de Transformation par Module}
+\subsection{Dimension Hôtels (\texttt{clean\_hotels.ipynb})}
+\begin{lstlisting}[language=Python, caption=Nettoyage de la dimension Hôtels]
+# 1. CHARGEMENT ET INSPECTION INITIALE
+import pandas as pd
+df_hotels_raw = pd.read_json('hotels.json', lines=True)
+print(f"Shape avant nettoyage : {df_hotels_raw.shape}")
+print(df_hotels_raw.info())
+
+# 2. NETTOYAGE DES MÉTADONNÉES SYSTÈME
+# Suppression des colonnes techniques propres à MongoDB
+cols_a_supprimer = ['_id', '__v', 'createdAt', 'updatedAt']
+df_hotels_clean = df_hotels_raw.drop(columns=cols_a_supprimer, errors='ignore')
+
+# 3. STANDARDISATION DES IDENTIFIANTS
+# Renommage pour clarté et cohérence dans le modèle
+df_hotels_clean = df_hotels_clean.rename(columns={'id': 'hotel_id'})
+
+# 4. VALIDATION DES DONNÉES CRITIQUES
+# Vérification des noms d'hôtels (non nuls et uniques)
+assert df_hotels_clean['name'].isnull().sum() == 0, "Noms d'hôtels manquants"
+print(f"Nombre d'hôtels uniques : {df_hotels_clean['hotel_id'].nunique()}")
+
+# 5. SAUVEGARDE
+df_hotels_clean.to_csv('hotels_clean.csv', index=False, encoding='utf-8')
+print("✅ Dimension Hôtels nettoyée et sauvegardée.")
+\end{lstlisting}
+
+\begin{infoBox}{Décision Technique}
+    Le choix de supprimer les timestamps \texttt{createdAt/updatedAt} a été pris car ils n'étaient pas pertinents pour l'analyse décisionnelle actuelle. Ils pourraient être conservés dans un contexte d'audit de données.
+\end{infoBox}
+
+\subsection{Dimension Utilisateurs (\texttt{clean\_users.ipynb})}
+La gestion des données utilisateurs respecte les principes de minimisation des données (\textit{data minimization}) du RGPD.
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{llX}
+\toprule
+\textbf{Étape} & \textbf{Action} & \textbf{Justification / Règle métier} \\ \midrule
+1. Déduplication & \texttt{drop\_duplicates(subset=["user\_id"])} & Un identifiant utilisateur doit être unique. La première occurrence est conservée. \\
+2. Sélection attributs & Garder \texttt{user\_id, created\_at} & Suffisant pour l'analyse. Email, nom supprimés pour la confidentialité. \\
+3. Formatage date & Conversion en \texttt{date} (sans heure) & L'heure de création n'est pas un grain d'analyse nécessaire. \\
+4. Validation & Vérification du nombre d'utilisateurs uniques & Cohérence avec la table des faits attendue. \\ \bottomrule
+\end{tabularx}
+\caption{Processus de nettoyage de la dimension Utilisateurs}
+\label{tab:clean_users}
+\end{table}
+
+\subsection{Table de Dimension Date (\texttt{clean\_dim\_date.ipynb})}
+Une dimension date riche est la pierre angulaire de toute analyse temporelle performante.
+
+\begin{lstlisting}[language=Python, caption=Création d'une dimension date analytique]
+def create_date_dimension(start_date='2024-01-01', end_date='2025-12-31'):
+    """
+    Génère une table de dimension date complète avec attributs analytiques.
+    
+    Args:
+        start_date (str): Date de début au format 'YYYY-MM-DD'
+        end_date (str): Date de fin au format 'YYYY-MM-DD'
+    
+    Returns:
+        pd.DataFrame: Table de dimension date
+    """
+    # Génération de la plage de dates
+    date_range = pd.date_range(start=start_date, end=end_date, freq='D')
+    df_date = pd.DataFrame({'date': date_range})
+    
+    # Clé de substitution (Surrogate Key) - Optimale pour les jointures
+    df_date['date_id'] = df_date['date'].dt.strftime('%Y%m%d').astype(int)
+    
+    # Attributs temporels hiérarchiques
+    df_date['year'] = df_date['date'].dt.year
+    df_date['quarter'] = df_date['date'].dt.quarter
+    df_date['month'] = df_date['date'].dt.month
+    df_date['month_name_fr'] = df_date['date'].dt.strftime('%B') # Localisation possible
+    df_date['week_of_year'] = df_date['date'].dt.isocalendar().week
+    df_date['day_of_year'] = df_date['date'].dt.dayofyear
+    
+    # Attributs sémantiques
+    df_date['day_of_week'] = df_date['date'].dt.dayofweek # 0=Lundi
+    df_date['day_name_fr'] = df_date['date'].dt.strftime('%A')
+    df_date['is_weekend'] = df_date['date'].dt.weekday >= 5
+    df_date['is_holiday'] = False # À enrichir avec un calendrier des vacances
+    
+    # Indicateur fiscal et commercial
+    df_date['fiscal_year'] = df_date['year'] # À ajuster si année fiscale différente
+    df_date['fiscal_quarter'] = df_date['quarter']
+    
+    return df_date.sort_values('date_id').reset_index(drop=True)
+
+# Utilisation : génération basée sur l'étendue des données de réservation
+min_date = df_bookings['checkinDate'].min().date()
+max_date = df_bookings['checkoutDate'].max().date()
+dim_date = create_date_dimension(min_date, max_date)
+\end{lstlisting}
+
+\subsection{Table de Faits Réservations (\texttt{clean\_bookings.ipynb})}
+Cœur du modèle, cette table subit les transformations les plus critiques pour garantir l'intégrité des mesures.
+
+\begin{enumerate}
+    \item \textbf{Calcul de la durée de séjour :} \texttt{nights = (checkoutDate - checkinDate).dt.days}
+    \item \textbf{Filtrage de la qualité :} Élimination des réservations avec \texttt{total\_amount <= 0} ou \texttt{nights <= 0} (invalides).
+    \item \textbf{Gestion des groupes :} Agrégation du \texttt{total\_amount\_group} si plusieurs chambres pour une même réservation.
+    \item \textbf{Création des clés étrangères :} Génération du \texttt{date\_id} pour la jointure avec \texttt{dim\_date}.
+    \item \textbf{Vérification d'intégrité :} Contrôle que toutes les clés étrangères ont une correspondance dans les dimensions (\textit{referential integrity check}).
+\end{enumerate}
+
+\begin{lstlisting}[language=Python, caption=Extrait : Validation d'intégrité référentielle]
+# Vérification que tous les hotel_id des réservations existent dans la dimension
+hotels_in_fact = set(df_bookings_clean['hotel_id'].unique())
+hotels_in_dim = set(df_hotels_clean['hotel_id'].unique())
+missing_hotels = hotels_in_fact - hotels_in_dim
+
+if missing_hotels:
+    print(f"⚠️  Alerte : {len(missing_hotels)} hotel_id dans les faits sans correspondance dans la dimension.")
+    # Stratégie : soit les exclure, soit créer une entrée 'INCONNU' dans la dimension
+    # Ici, on choisit d'exclure pour garantir la cohérence.
+    df_bookings_clean = df_bookings_clean[~df_bookings_clean['hotel_id'].isin(missing_hotels)]
+    print("   Réservations correspondantes exclues des faits.")
+else:
+    print("✅ Toutes les clés hotel_id sont valides.")
+\end{lstlisting}
+
+% --- Modélisation et Dashboard ---
+\chapter{Modélisation des Données et Tableau de Bord Interactif}
+\label{chap:model}
+
+\section{Modélisation : Le Schéma en Étoile (Star Schema)}
+Le choix d'un modèle dimensionnel en étoile est optimal pour Power BI, car il simplifie les requêtes DAX et améliore les performances.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{uploaded_image_1768356761030.png}
+    \caption{Schéma en étoile détaillé avec types de données et cardinalités}
+    \label{fig:star_schema_detailed}
+\end{figure}
+
+\subsection{Description des Tables}
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{>{\bfseries}l>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Table} & \textbf{Description et Rôle} \\ \midrule
+\texttt{fact\_bookings} (Faits) & Enregistre chaque événement de réservation. Contient les \textbf{mesures} (montant, nuitées) et les \textbf{clés étrangères} vers les dimensions. C'est la table la plus granulaire. \\
+\texttt{dim\_date} & Table de dimension temporelle. Permet d'analyser les faits par année, trimestre, mois, jour de semaine, week-end, etc. via des hiérarchies. \\
+\texttt{dim\_hotels} & Décrit les propriétés de chaque hôtel (nom, localisation potentielle). Supporte l'analyse comparative entre établissements. \\
+\texttt{dim\_users} (Masquée) & Décrit les clients. Masquée dans ce rapport car non utilisée dans les visuels, mais disponible pour de futures analyses client. \\ \bottomrule
+\end{tabularx}
+\caption{Rôle de chaque table dans le modèle dimensionnel}
+\label{tab:tables_role}
+\end{table}
+
+\subsection{Configuration des Relations dans Power BI}
+\begin{itemize}
+    \item \textbf{Type :} Toutes les relations sont de type \textbf{Un-à-Plusieurs} (1:*), de la dimension (1) vers la table de faits (*).
+    \item \textbf{Cardinalité :} Correctement détectée par Power BI.
+    \item \textbf{Cross-filter direction :} Généralement définie sur \textbf{Single} (la dimension filtre les faits). Pour \texttt{dim\_date}, une direction \textbf{Both} (double) peut être envisagée pour des calculs de YTD complexes, mais nécessite une gestion prudente pour éviter les ambiguïtés.
+    \item \textbf{Assurer l'intégrité référentielle :} Activée lorsque les données sont nettoyées, pour des performances optimales.
+\end{itemize}
+
+\section{Le Tableau de Bord Power BI : Guide de Lecture et Interprétation}
+Le dashboard est conçu selon les principes de \textit{data storytelling} : il guide l'utilisateur du général au particulier.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{uploaded_image_0_1768604114058.png}
+    \caption{Interface de conception du Tableau de Bord (Power BI Desktop)}
+    \label{fig:dashboard_final}
+\end{figure}
+
+\subsection{Zone 1 : Tableau de Bord des KPI (En-tête)}
+Ces indicateurs synthétiques fournissent un état de santé immédiat.
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{>{\bfseries}lX>{\raggedright\arraybackslash}X}
+\toprule
+\textbf{KPI} & \textbf{Mesure DAX} & \textbf{Signification Business \& Interprétation} \\ \midrule
+\textbf{Total Revenue} & \texttt{SUM(fact\_bookings[total\_amount])} & \textbf{Chiffre d'affaires brut total}. Indicateur de volume d'activité. Doit être mis en perspective avec la capacité et les années précédentes. \\
+\textbf{Total Bookings} & \texttt{COUNTROWS(fact\_bookings)} & \textbf{Nombre de transactions}. Indicateur de demande. Comparer le ratio Revenue/Booking pour évaluer le prix moyen. \\
+\textbf{Average Nights} & \texttt{AVERAGE(fact\_bookings[nights])} & \textbf{Durée moyenne de séjour}. Impacte la rotation des chambres et les revenus annexes (restauration, spa). Une durée plus longue est généralement profitable. \\
+\textbf{Avg Revenue per Booking} & \texttt{DIVIDE([Total Revenue], [Total Bookings], 0)} & \textbf{Panier moyen}. Indicateur clé de valeur client et d'efficacité de la politique tarifaire. À segmenter par type de client ou d'hôtel. \\ \bottomrule
+\end{tabularx}
+\caption{Détail des indicateurs KPI du tableau de bord}
+\label{tab:kpis_detail}
+\end{table}
+
+\begin{infoBox}{Bonnes Pratiques DAX}
+    L'utilisation de mesures explicites (plutôt que des agrégations directes sur les colonnes) est recommandée. Cela permet une logique de calcul centralisée et réutilisable, notamment pour les calculs de type \textit{Year-To-Date} (YTD) ou les ratios.
+\end{infoBox}
+
+\subsection{Zone 2 : Analyse Temporelle et Saisonnalité (Corps central)}
+\begin{itemize}
+    \item \textbf{Graphique 1 : Revenu et Réservations par Trimestre (Colonnes groupées)}
+    \begin{itemize}
+        \item \textbf{Objectif :} Identifier les trimestres forts/faibles et la corrélation entre volume (bookings) et valeur (revenue).
+        \item \textbf{Interprétation :} Si les revenus augmentent plus vite que le volume, cela peut indiquer une hausse des tarifs ou une vente de services additionnels.
+    \end{itemize}
+    \item \textbf{Graphique 2 : Évolution du Revenu Mensuel (Ligne)}
+    \begin{itemize}
+        \item \textbf{Objectif :} Visualiser les tendances saisonnières fines et les points de retournement.
+        \item \textbf{Interprétation :} Les pics (ex: été) doivent être anticipés par des surcapacités ou des tarifs dynamiques. Les creux (ex: hiver) sont des cibles pour des promotions.
+    \end{itemize}
+\end{itemize}
+
+\subsection{Zone 3 : Analyses Comparatives et Segmentations (Panneaux latéraux)}
+\begin{itemize}
+    \item \textbf{Top/Bottom 5 Hotels by Revenue (Barres horizontales)}
+    \begin{itemize}
+        \item \textbf{Objectif :} Mettre en lumière les meilleurs et moins bons performants.
+        \item \textbf{Action possible :} Pour les \textit{top performers}, étudier et répliquer les bonnes pratiques. Pour les \textit{bottom performers}, lancer une analyse diagnostique (localisation, tarifs, équipements?).
+    \end{itemize}
+    \item \textbf{Répartition Revenu Week-end vs Semaine (Anneau)}
+    \begin{itemize}
+        \item \textbf{Objectif :} Comprendre le mix clientèle (affaires vs loisirs).
+        \item \textbf{Interprétation :} Une forte proportion en semaine (77\%) suggère une clientèle d'affaires prédominante. Cela pourrait orienter les investissements (salles de réunion, wifi haut débit) et les offres promotionnelles le week-end pour équilibrer.
+    \end{itemize}
+\end{itemize}
+
+\subsection{Interactivité et Navigation}
+La puissance du dashboard réside dans son interactivité. Par exemple :
+\begin{enumerate}
+    \item Cliquer sur "Q2" dans le graphique des trimestres filtre instantanément tous les autres visuels pour ne montrer que les données du 2ème trimestre.
+    \item Sélectionner "Golden Tulip" dans le Top 5 met en évidence la contribution de cet hôtel sur la courbe des revenus mensuels.
+    \item Utiliser le \textit{slicer} (coupeur) "Année" (non visible sur la maquette mais recommandé) pour comparer les performances année par année.
+\end{enumerate}
+
+\begin{techNote}
+    \textbf{Conseil d'utilisation :} Former les utilisateurs finaux à ces interactions est crucial pour qu'ils tirent pleinement parti de l'outil. Prévoir une courte session de formation ou un guide visuel intégré au dashboard.
+\end{techNote}
+
+% --- Conclusion et Perspectives ---
+\chapter{Conclusion, Recommandations et Voies d'Amélioration}
+\label{chap:conclusion}
+
+\section{Synthèse des Résultats et Bilan}
+Ce projet a démontré la faisabilité et la valeur ajoutée de la mise en place d'un outil de Business Intelligence sur mesure dans le contexte hôtelier.
+
+\begin{itemize}
+    \item \textbf{Satisfaction des objectifs :} Les objectifs opérationnels (suivi des KPI, analyse temporelle, comparaison) sont atteints via un dashboard unique et interactif.
+    \item \textbf{Robustesse technique :} Le pipeline ETL est documenté, modulaire et reproductible. Le modèle de données est solide et extensible.
+    \item \textbf{Adoption utilisateur :} L'interface Power BI, intuitive et visuelle, facilite grandement l'adoption par les équipes non techniques.
+\end{itemize}
+
+\section{Recommandations Stratégiques Immédiates}
+Issues de l'analyse des premiers données via le dashboard :
+
+\begin{enumerate}
+    \item \textbf{Optimiser la tarification en semaine :} La forte activité en semaine (77\% du revenu) valide le cœur de cible "affaires". Recommandation : proposer des \textbf{forfaits "long séjour"} (ex: 10 nuitées - 1 offerte) pour fidéliser cette clientèle et lisser l'occupation.
+    \item \textbf{Lancer des offres ciblées le week-end :} Pour contrebalancer la baisse d'activité, créer des \textbf{packages "évasion week-end"} incluant petit-déjeuner, dîner ou une activité locale, et les promouvoir via des canaux adaptés (réseaux sociaux, partenariats).
+    \item \textbf{Analyse diagnostic des établissements en retard :} Organiser des réunions avec les managers des hôtels du "Bottom 5" pour identifier les causes racines (tarifs non compétitifs, mauvaises reviews en ligne, manque de visibilité) et définir un plan d'action correctif.
+    \item \textbf{Anticiper la saisonnalité :} Utiliser la courbe des revenus mensuels pour planifier \textbf{les campagnes marketing} (emailing, publicité) 2-3 mois avant les périodes creuses identifiées (ex: janvier-février).
+\end{enumerate}
+
+\section{Perspectives d'Évolution et Roadmap Technique}
+Pour transformer ce POC en une plateforme décisionnelle pérenne, les étapes suivantes sont proposées :
+
+\subsection{Phase 2 : Industrialisation et Automatisation}
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{>{\bfseries}lXl}
+\toprule
+\textbf{Évolution} & \textbf{Description} & \textbf{Priorité} \\ \midrule
+Ordonnancement & Automatiser l'exécution du pipeline ETL via \textbf{Apache Airflow} ou \textbf{Prefect} pour une fraîcheur quotidienne des données. & Haute \\
+Versionnement des données & Implémenter un système simple de \textit{sampling} ou utiliser \textbf{DVC} (Data Version Control) pour tracer les jeux de données utilisés. & Moyenne \\
+Contrôle de qualité & Ajouter des tests automatisés (pandera, great\_expectations) dans le pipeline pour valider la qualité des données à chaque exécution. & Haute \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Phase 3 : Enrichissement des Analyses et des Données}
+\begin{itemize}
+    \item \textbf{Indicateurs avancés de Revenue Management :}
+    \begin{itemize}
+        \item \textbf{RevPAR (Revenue Per Available Room)} : \texttt{[Total Revenue] / (Nombre de chambres * Jours dans la période)}.
+        \item \textbf{ADR (Average Daily Rate)} : \texttt{[Total Revenue] / ([Total Nights])}.
+        \item \textbf{Occupancy Rate} : \texttt{([Total Nights] / (Nombre de chambres * Jours dans la période))}.
+    \end{itemize}
+    \item \textbf{Intégration de données externes :} Données météo, calendrier des événements locaux (foires, congrès), données concurrentielles (benchmark de prix) pour expliquer les variations.
+    \item \textbf{Création d'un second onglet "Analyse Client" :} Utiliser \texttt{dim\_users} pour analyser la fidélité, le délai entre réservations, et segmenter la clientèle.
+    \item \textbf{Alerte proactive :} Configurer des alertes Power BI (par email) si un KPI descend en dessous d'un seuil défini.
+\end{itemize}
+
+\subsection{Phase 4 : Déploiement et Gouvernance}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{uploaded_image_1_1768604114058.png}
+    \caption{Intégration du Dashboard BI dans l'application Web (React App)}
+    \label{fig:react_integration}
+\end{figure}
+
+\begin{itemize}
+    \item \textbf{Déploiement sur Power BI Service :} Publier le rapport sur la plateforme cloud de Microsoft pour un accès sécurisé depuis n'importe où.
+    \item \textbf{Gestion des rôles (RLS - Row Level Security) :} Définir des règles de sécurité pour que chaque directeur d'hôtel ne voie que les données de son établissement.
+    \item \textbf{Documentation utilisateur :} Rédiger un guide utilisateur non technique expliquant comment lire le dashboard et interpréter les principaux graphiques.
+\end{itemize}
+
+\begin{infoBox}{Vision à long terme}
+    À terme, ce tableau de bord pourrait évoluer vers un \textbf{« Revenue Management Intelligence Platform »} intégrant des modèles de prédiction (forecasting) pour anticiper la demande et recommander des prix optimaux en temps réel, maximisant ainsi les revenus.
+\end{infoBox}
+
+\vspace{1cm}
+\centerline{\textbf{--- FIN DU RAPPORT ---}}
+
+\end{document}

@@ -1,0 +1,121 @@
+_id,name,location,pricePerNight,description,createdAt,__v
+69558e1b678c5a12d6d754d8,La Badira Hammamet,Hammamet,180,"Vue mer, spa, plage privee.",2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754d9,Four Seasons Tunis,Gammarth,260,Luxe en front de mer a Gammarth.,2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754da,Movenpick Gammarth,Gammarth,190,Resort 5* avec plage et spa.,2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754db,Hasdrubal Thalassa Djerba,Djerba,160,Thalasso et suites spacieuses.,2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754dc,Iberostar Kantaoui Bay,Port El Kantaoui,140,All inclusive pour familles.,2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754dd,Laico Tunis,Tunis,130,"Centre-ville, business & loisirs.",2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754de,The Residence Tunis,Gammarth,210,"Golf, thalasso, plage privee.",2025-12-31T20:56:59.408Z,0
+69558e1b678c5a12d6d754df,Radisson Blu Hammamet,Hammamet,145,"Resort moderne, mer et spa.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e0,Hasdrubal Prestige Djerba,Djerba,220,"Suites, piscine lagon, thalasso.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e1,Sousse Pearl Marriott,Sousse,150,"Front de mer, restaurants et bars.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e2,Golden Tulip Gammarth,Gammarth,165,"Plage privee, piscine, spa.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e3,Ramada Plaza Tunis,Gammarth,145,Acces direct a la plage.,2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e4,Barcelo Concorde Lac,Les Berges du Lac,155,Business hotel au Lac de Tunis.,2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e5,El Mouradi Gammarth,Gammarth,120,"Rapport qualite/prix, front de mer.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e6,Novotel Tunis,Tunis,110,"Business, proche centre-ville.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e7,Ibis Tunis,Tunis,80,Budget centre-ville.,2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e8,Hotel Carlton Tunis,Tunis,90,Sur l avenue Habib Bourguiba.,2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754e9,El Mouradi Skanes,Monastir,95,"Front de mer, proche aeroport.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754ea,Marhaba Beach,Sousse,105,Hotel plage avec piscines.,2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754eb,Royal Kenz,Port El Kantaoui,125,"Adults friendly, spa, golf proche.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754ec,Riu Imperial Marhaba,Port El Kantaoui,150,"All inclusive, plage privee.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754ed,Radisson Blu Ulysse,Djerba,170,"Resort 5*, plage et spa.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754ee,Palm Beach Palace,Djerba,140,"Adults only, plage et piscine.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754ef,Royal Garden Palace,Djerba,160,"Golf a proximite, plage privee.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f0,Vincci Djerba Resort,Djerba,115,"Family friendly, animations.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f1,Hasdrubal Yasmine,Yasmine Hammamet,170,"Thalasso, suites spacieuses.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f2,Mehari Hammamet,Yasmine Hammamet,140,"Plage privee, piscine.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f3,Alhambra Thalasso,Yasmine Hammamet,135,"Thalasso, proche Marina.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f4,Medina Mediterranea,Yasmine Hammamet,150,"Ambiance Medina, proche parc Carthage Land.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f5,Le Sultan,Hammamet,125,"Familial, front de mer.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f6,Sentido Phenicia,Hammamet,115,"Plage, jardins, animations.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f7,Sindbad Hammamet,Hammamet,130,"Bungalows, plage et golf proche.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f8,Royal Azur,Hammamet,140,"Spa, plage privee.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754f9,The Mirage Resort,Hammamet,150,"Bungalows, plage, piscines.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754fa,Diar Lemdina,Yasmine Hammamet,100,"Style Medina, proche attractions.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754fb,TUI Magic Life Africana,Yasmine Hammamet,155,"All inclusive, club famille.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754fc,Hotel Paris Concorde,Tunis,120,"Quartier Lac, business.",2025-12-31T20:56:59.409Z,0
+69558e1b678c5a12d6d754fd,Dar El Jeld Hotel,Tunis Medina,180,Boutique hotel dans la Medina.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d754fe,Maison Dedine,Sidi Bou Said,220,"Maison d hotes de luxe, vue mer.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d754ff,Dar Said,Sidi Bou Said,160,"Charme andalous, vue sur la baie.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75500,La Villa Bleue,Sidi Bou Said,210,Boutique hotel vue panoramique.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75501,Regency Tunis,Gammarth,140,"Plage privee, piscines.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75502,Hotel Diplomat,Tunis,85,Business centre-ville.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75503,Hotel Africa,Tunis,95,Classique sur Habib Bourguiba.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75504,El Mouradi Palace,Port El Kantaoui,110,"Plage, proche golf.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75505,Jaz Tour Khalef,Sousse,120,"Plage, spa thalasso.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75506,Iberostar Royal El Mansour,Mahdia,140,"All inclusive, front de mer.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75507,Vincci Flora Park,Yasmine Hammamet,100,"Adults only, proche plage.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75508,La Badira Hammamet - 1,Hammamet,185,"Vue mer, spa, plage privee.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75509,Four Seasons Tunis - 1,Gammarth,265,Luxe en front de mer a Gammarth.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7550a,Movenpick Gammarth - 1,Gammarth,195,Resort 5* avec plage et spa.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7550b,Hasdrubal Thalassa Djerba - 1,Djerba,165,Thalasso et suites spacieuses.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7550c,Iberostar Kantaoui Bay - 1,Port El Kantaoui,145,All inclusive pour familles.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7550d,Laico Tunis - 1,Tunis,135,"Centre-ville, business & loisirs.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7550e,The Residence Tunis - 1,Gammarth,215,"Golf, thalasso, plage privee.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7550f,Radisson Blu Hammamet - 1,Hammamet,150,"Resort moderne, mer et spa.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75510,Hasdrubal Prestige Djerba - 1,Djerba,225,"Suites, piscine lagon, thalasso.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75511,Sousse Pearl Marriott - 1,Sousse,155,"Front de mer, restaurants et bars.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75512,Golden Tulip Gammarth - 1,Gammarth,170,"Plage privee, piscine, spa.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75513,Ramada Plaza Tunis - 1,Gammarth,150,Acces direct a la plage.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75514,Barcelo Concorde Lac - 1,Les Berges du Lac,160,Business hotel au Lac de Tunis.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75515,El Mouradi Gammarth - 1,Gammarth,125,"Rapport qualite/prix, front de mer.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75516,Novotel Tunis - 1,Tunis,115,"Business, proche centre-ville.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75517,Ibis Tunis - 1,Tunis,85,Budget centre-ville.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75518,Hotel Carlton Tunis - 1,Tunis,95,Sur l avenue Habib Bourguiba.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d75519,El Mouradi Skanes - 1,Monastir,100,"Front de mer, proche aeroport.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7551a,Marhaba Beach - 1,Sousse,110,Hotel plage avec piscines.,2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7551b,Royal Kenz - 1,Port El Kantaoui,130,"Adults friendly, spa, golf proche.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7551c,Riu Imperial Marhaba - 1,Port El Kantaoui,155,"All inclusive, plage privee.",2025-12-31T20:56:59.410Z,0
+69558e1b678c5a12d6d7551d,Radisson Blu Ulysse - 1,Djerba,175,"Resort 5*, plage et spa.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7551e,Palm Beach Palace - 1,Djerba,145,"Adults only, plage et piscine.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7551f,Royal Garden Palace - 1,Djerba,165,"Golf a proximite, plage privee.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75520,Vincci Djerba Resort - 1,Djerba,120,"Family friendly, animations.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75521,Hasdrubal Yasmine - 1,Yasmine Hammamet,175,"Thalasso, suites spacieuses.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75522,Mehari Hammamet - 1,Yasmine Hammamet,145,"Plage privee, piscine.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75523,Alhambra Thalasso - 1,Yasmine Hammamet,140,"Thalasso, proche Marina.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75524,Medina Mediterranea - 1,Yasmine Hammamet,155,"Ambiance Medina, proche parc Carthage Land.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75525,Le Sultan - 1,Hammamet,130,"Familial, front de mer.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75526,Sentido Phenicia - 1,Hammamet,120,"Plage, jardins, animations.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75527,Sindbad Hammamet - 1,Hammamet,135,"Bungalows, plage et golf proche.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75528,Royal Azur - 1,Hammamet,145,"Spa, plage privee.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75529,The Mirage Resort - 1,Hammamet,155,"Bungalows, plage, piscines.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7552a,Diar Lemdina - 1,Yasmine Hammamet,105,"Style Medina, proche attractions.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7552b,TUI Magic Life Africana - 1,Yasmine Hammamet,160,"All inclusive, club famille.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7552c,Hotel Paris Concorde - 1,Tunis,125,"Quartier Lac, business.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7552d,Dar El Jeld Hotel - 1,Tunis Medina,185,Boutique hotel dans la Medina.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7552e,Maison Dedine - 1,Sidi Bou Said,225,"Maison d hotes de luxe, vue mer.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7552f,Dar Said - 1,Sidi Bou Said,165,"Charme andalous, vue sur la baie.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75530,La Villa Bleue - 1,Sidi Bou Said,215,Boutique hotel vue panoramique.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75531,Regency Tunis - 1,Gammarth,145,"Plage privee, piscines.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75532,Hotel Diplomat - 1,Tunis,90,Business centre-ville.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75533,Hotel Africa - 1,Tunis,100,Classique sur Habib Bourguiba.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75534,El Mouradi Palace - 1,Port El Kantaoui,115,"Plage, proche golf.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75535,Jaz Tour Khalef - 1,Sousse,125,"Plage, spa thalasso.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75536,Iberostar Royal El Mansour - 1,Mahdia,145,"All inclusive, front de mer.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75537,Vincci Flora Park - 1,Yasmine Hammamet,105,"Adults only, proche plage.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75538,La Badira Hammamet - 2,Hammamet,190,"Vue mer, spa, plage privee.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d75539,Four Seasons Tunis - 2,Gammarth,270,Luxe en front de mer a Gammarth.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7553a,Movenpick Gammarth - 2,Gammarth,200,Resort 5* avec plage et spa.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7553b,Hasdrubal Thalassa Djerba - 2,Djerba,170,Thalasso et suites spacieuses.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7553c,Iberostar Kantaoui Bay - 2,Port El Kantaoui,150,All inclusive pour familles.,2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7553d,Laico Tunis - 2,Tunis,140,"Centre-ville, business & loisirs.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7553e,The Residence Tunis - 2,Gammarth,220,"Golf, thalasso, plage privee.",2025-12-31T20:56:59.411Z,0
+69558e1b678c5a12d6d7553f,Radisson Blu Hammamet - 2,Hammamet,155,"Resort moderne, mer et spa.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75540,Hasdrubal Prestige Djerba - 2,Djerba,230,"Suites, piscine lagon, thalasso.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75541,Sousse Pearl Marriott - 2,Sousse,160,"Front de mer, restaurants et bars.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75542,Golden Tulip Gammarth - 2,Gammarth,175,"Plage privee, piscine, spa.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75543,Ramada Plaza Tunis - 2,Gammarth,155,Acces direct a la plage.,2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75544,Barcelo Concorde Lac - 2,Les Berges du Lac,165,Business hotel au Lac de Tunis.,2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75545,El Mouradi Gammarth - 2,Gammarth,130,"Rapport qualite/prix, front de mer.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75546,Novotel Tunis - 2,Tunis,120,"Business, proche centre-ville.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75547,Ibis Tunis - 2,Tunis,90,Budget centre-ville.,2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75548,Hotel Carlton Tunis - 2,Tunis,100,Sur l avenue Habib Bourguiba.,2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d75549,El Mouradi Skanes - 2,Monastir,105,"Front de mer, proche aeroport.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d7554a,Marhaba Beach - 2,Sousse,115,Hotel plage avec piscines.,2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d7554b,Royal Kenz - 2,Port El Kantaoui,135,"Adults friendly, spa, golf proche.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d7554c,Riu Imperial Marhaba - 2,Port El Kantaoui,160,"All inclusive, plage privee.",2025-12-31T20:56:59.412Z,0
+69558e1b678c5a12d6d7554d,Radisson Blu Ulysse - 2,Djerba,180,"Resort 5*, plage et spa.",2025-12-31T20:56:59.413Z,0
+69558e1b678c5a12d6d7554e,Palm Beach Palace - 2,Djerba,150,"Adults only, plage et piscine.",2025-12-31T20:56:59.413Z,0
+69558e1b678c5a12d6d7554f,Royal Garden Palace - 2,Djerba,170,"Golf a proximite, plage privee.",2025-12-31T20:56:59.413Z,0
